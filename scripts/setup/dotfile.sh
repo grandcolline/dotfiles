@@ -70,6 +70,10 @@ RecInfo "setup ghostty setting"
 CreateLink $dir_path/config/ghostty $XDG_CONFIG_HOME/ghostty
 echo ""
 
+RecInfo "setup rex setting"
+CreateLink $dir_path/config/rex $XDG_CONFIG_HOME/rex
+echo ""
+
 RecInfo "setup vim setting"
 CreateLink $dir_path/vimrc $HOME/.vimrc
 echo ""
