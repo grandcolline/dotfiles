@@ -12,6 +12,7 @@ my config files...
 | [Fish](https://github.com/fish-shell/fish-shell) | main command line shell                   |
 | [NeoVim](https://github.com/neovim/neovim)       | main editor                               |
 | [tmux](https://github.com/tmux/tmux)             | terminal multiplexer                      |
+| rex                                              | terminal multiplexer                      |
 | [zoxide](https://github.com/ajeetdsouza/zoxide)  | tool for quick access to directories      |
 | [fzf](https://github.com/junegunn/fzf)           | fuzzy finder for terminal & vim           |
 | [fd](https://github.com/sharkdp/fd)              | file search                               |
