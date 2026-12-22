@@ -3,9 +3,9 @@
 # -------------------
 function prompt_pc -d "Display the current directory"
   if [ "$PC_NAME" != "" ]
-    set -g bg_color 'magenta'
+    set -g bg_color 'b294bb' # magenta
     set_color -b $bg_color
-    set_color 'white'
+    set_color 'FFFFFF'
     echo -n " $PC_NAME "
   end
 end
@@ -14,9 +14,9 @@ end
 # ディレクトリ表示
 # -------------------
 function prompt_dir -d "Display the current directory"
-  set -g bg_color '#7F833D' # green
+  set -g bg_color '#6F7335' # green
   set_color -b $bg_color
-  set_color 'white'
+  set_color 'FFFFFF'
   echo -n " "(prompt_pwd)" "
 end
 
@@ -36,11 +36,11 @@ function prompt_git -d "Display the current git state"
     set -g bg_color '#516A88' # blue
     # HEADがあり、indexされていたら紫
     if git rev-parse --quiet --verify HEAD >/dev/null 2>&1; and not git diff-index --cached --quiet --exit-code --ignore-submodules=dirty HEAD
-      set -g bg_color 'magenta'
+      set -g bg_color 'b294bb' # magenta
     end
     # コンフリクトなど TODO:もっとしっかり感知したい
     if [ "$branch" = "" ]
-      set bg_color 'red'
+      set bg_color 'cc6666' # red
     end
 
     # 差分表示
@@ -66,17 +66,17 @@ function prompt_git -d "Display the current git state"
 
     # 表示
     set_color -b $bg_color
-    set_color 'white'
+    set_color 'FFFFFF'
     echo -n ' '
     echo -n $branch
     echo -n $diff_display
     echo -n ' '
     if [ "$dirty_change" -eq 1 ]
-      set_color 'yellow'
+      set_color 'f0c674' # yellow
       echo -n "●"
     end
     if [ "$dirty_add" -eq 1 ]
-      set_color 'red'
+      set_color 'cc6666' # red
       echo -n "●"
     end
     if [ "$dirty_change" -eq 1 ]; or [ "$dirty_add" -eq 1 ]
@@ -92,9 +92,9 @@ function prompt_status -d "the symbols for a non zero exit status, root and back
   # status
   if [ $RETVAL -ne 0 ]
     # set -g prompt_status_flg 1
-    set -g bg_color 'red'
+    set -g bg_color 'cc6666' # red
     set_color -b $bg_color
-    set_color black
+    set_color '1d1f21' # black
     echo -n " ✘ "
   end
 end
