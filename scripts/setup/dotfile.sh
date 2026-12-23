@@ -60,6 +60,7 @@ echo ""
 
 RecInfo "setup tmux setting"
 CreateLink $dir_path/tmux.conf $HOME/.tmux.conf
+CreateLink $dir_path/config/tmux $XDG_CONFIG_HOME/tmux
 echo ""
 
 RecInfo "setup neovim setting"
@@ -83,7 +84,7 @@ CreateLink $dir_path/bashrc $HOME/.bashrc
 echo ""
 
 RecInfo "setup claude setting"
-CreateLink $dir_path/claude/skills $HOME/.claude/skills
+# CreateLink $dir_path/claude/skills $HOME/.claude/skills
 # CreateLink $dir_path/claude/statusline.sh $HOME/.claude/statusline.sh
 CreateLink $dir_path/claude/notify.sh $HOME/.claude/notify.sh
 
