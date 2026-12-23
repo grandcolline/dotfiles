@@ -38,3 +38,5 @@
 # 最後に .config/git/local で override
 [include]
   path = local
+[credential "https://github.com"]
+	helper = "!f() { test \"$1\" = get && test -n \"$GITHUB_TOKEN\" && printf \"username=x-access-token\\npassword=%s\\n\" \"$GITHUB_TOKEN\"; }; f"
