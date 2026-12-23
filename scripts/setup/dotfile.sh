@@ -59,7 +59,8 @@ RecExec curl \
 echo ""
 
 RecInfo "setup tmux setting"
-CreateLink $dir_path/tmux.conf $HOME/.tmux.conf
+# 設定は $XDG_CONFIG_HOME/tmux/tmux.conf (tmux 3.1+)。古い ~/.tmux.conf のリンクが残ると優先されるので消す
+[ -L "$HOME/.tmux.conf" ] && RecExec unlink "$HOME/.tmux.conf"
 CreateLink $dir_path/config/tmux $XDG_CONFIG_HOME/tmux
 echo ""
 
